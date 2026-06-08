@@ -1,0 +1,5 @@
+aws_region        = "ap-southeast-1"
+project_name      = "aws-web-app"
+environment       = "dev"
+state_bucket_name = "REPLACE_WITH_GLOBALLY_UNIQUE_TF_STATE_BUCKET"
+lock_table_name   = "terraform-state-locks"
